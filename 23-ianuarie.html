@@ -9,7 +9,6 @@
 <meta property="og:locale" content="ro_RO">
 <meta property="og:title" content="Enache Mihai — 18 ani">
 <meta property="og:description" content="Ești invitat la majoratul lui Enache Mihai — 23 Ianuarie 2027">
-<meta property="og:url" content="https://st0rm1xx.github.io/Invitatie-Majorat-Enache-Mihai/23-ianuarie.html">
 <meta property="og:image" content="https://st0rm1xx.github.io/Invitatie-Majorat-Enache-Mihai/preview-23-ianuarie.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -131,6 +130,8 @@ textarea{min-height:100px;resize:vertical}
 }
 .submit:disabled{opacity:.55;cursor:wait}
 .status{min-height:28px;margin-top:15px;font-size:18px}
+.rsvp-note{margin-top:18px;font-size:24px}
+@media (max-width:600px){.rsvp-note{font-size:20px}}
 .honeypot{position:absolute;left:-9999px;opacity:0}
 .goodbye{text-align:center;min-height:85svh}
 .goodbye .small{font-size:clamp(26px,4vw,42px)}
@@ -291,6 +292,7 @@ textarea{min-height:100px;resize:vertical}
       <input type="checkbox" name="botcheck" class="honeypot" tabindex="-1" autocomplete="off" style="display:none">
       <input type="hidden" name="Număr persoane" id="adultHidden" value="1">
       <button class="submit" id="submitBtn" type="submit">Confirmă Prezența</button>
+      <p class="rsvp-note">Te rog să confirmi până pe 15 Ianuarie</p>
       <div class="status" id="status"></div>
     </form>
   </div>
